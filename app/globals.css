@@ -870,3 +870,63 @@ body {
     display: none;
   }
 }
+
+/* ---------- Privacy ---------- */
+.privacy-link {
+  position: fixed;
+  right: 12px;
+  bottom: calc(44px + var(--safe-bottom));
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(238, 241, 230, 0.94);
+  color: var(--mangrove);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(23, 58, 49, 0.16);
+  transition: background-color 160ms var(--ease-out);
+}
+.privacy-link:hover {
+  background: var(--paper);
+}
+.notice {
+  min-height: 100%;
+  padding: calc(24px + var(--safe-top)) max(20px, calc(50vw - 320px)) calc(48px + var(--safe-bottom));
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+.notice h1,
+.notice h2 {
+  font-family: var(--font-display);
+  color: var(--mangrove);
+  line-height: 1.1;
+}
+.notice h1 {
+  margin: 28px 0 0;
+  font-size: 2.6rem;
+}
+.notice h2 {
+  margin: 28px 0 0;
+  font-size: 1.5rem;
+}
+.notice p,
+.notice ul {
+  margin: 8px 0 0;
+}
+.notice .notice__date {
+  color: var(--ink-2);
+}
+.notice .btn {
+  margin-top: 8px;
+  text-decoration: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .privacy-link {
+    transition: none;
+  }
+}
