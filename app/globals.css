@@ -875,7 +875,7 @@ body {
 .privacy-link {
   position: fixed;
   right: 12px;
-  bottom: calc(12px + var(--safe-bottom));
+  bottom: calc(44px + var(--safe-bottom));
   z-index: 3;
   display: inline-flex;
   align-items: center;
